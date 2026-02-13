@@ -1,3 +1,9 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     height: 100vh;
@@ -8,7 +14,6 @@ body {
     font-family: "Pixelify Sans", sans-serif;
 }
 
-/* Envelope Screen */
 #envelope-container {
     text-align: center;
     cursor:pointer;
@@ -43,20 +48,13 @@ body {
 .letter-window{
     width: 90vw;
     max-width: 800px;
-    aspect-ratio: 3/2;
-    padding: 20px 20px 0 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-image: url("window.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
     border-radius: 12px;
     gap: 1px;
-    padding-top: 180px;
 
     transform: scale(1.2);
     opacity: 0;
@@ -69,19 +67,20 @@ body {
 }
 
 h1 {
-    font-size: 30px;
+    font-size: 18px;
     margin:0;
 }
 
 p {
-    font-size: 40px;
+    margin-top: 20px;
+    font-size: 24px;
 }
 
 /* Cat */
 
 .cat {
-    width: 250px;
-    margin: 10px 0;
+    width: 180px;
+    margin: 20px 0;
     transition: width 0.4s ease;
 }
 
@@ -93,7 +92,7 @@ p {
 .buttons {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 60px;
     position: relative;
 }
 
@@ -102,16 +101,21 @@ p {
 }
 
 .btn {
-    width: 120px;
+    width: 100px;
     cursor: pointer;
     user-select: none;
+
 }
 
 .yes-btn,
 .no-btn {
-width: 120px;
-height: auto;
-display: inline-block;
+    font-size: 30px;
+    font-family: "Pixelify Sans", sans-serif;
+    height: auto;
+    display: block;
+    border: 5px solid #d76159;
+    background: #e6c0cb;
+    color: #d76159;
 }
 
 .yes-btn {
@@ -137,3 +141,4 @@ display: inline-block;
     background-color: rgba(255,240,240,0.5);
     border-radius: 12px;
 }
+
